@@ -1,0 +1,21 @@
+{
+  "experiment_id": "S01_mamaylm_zero_shot",
+  "source_experiment": "E02_mamaylm_zero_shot",
+  "model_id": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+  "model_revision": "d412311be458242624cf1206c0679fa2fd0defdb",
+  "git_commit": "032734e9644c5fe81729cd59fabd291e0fd8f1f6",
+  "seed": 42,
+  "strategy": "zero_shot",
+  "prompt_template": "Розв'яжи математичну задачу.\n\n{statement}\n\nНадай лише кінцеву числову відповідь без пояснень.\n\nЗапиши ціле число без роздільників розрядів,\nдесятковий дріб через крапку без зайвих нулів,\nа звичайний дріб — у нескоротному вигляді a/b.\nОбери формат відповідно до умови задачі.\nНе додавай одиниці вимірювання.\n\nФормат відповіді:\nВідповідь: <число>",
+  "generation_config": {
+    "do_sample": false,
+    "max_new_tokens": 128
+  },
+  "dtype": "torch.float32",
+  "attention_implementation": "eager",
+  "device_map": "balanced",
+  "validation_accuracy": 0.6666666666666666,
+  "test_samples": 3561,
+  "test_sha256": "2349185ff9f4d567862a3cb01676e8908087ece0e9f9c53ced06ddfc1af66dcc",
+  "fallback_answer": "0"
+}

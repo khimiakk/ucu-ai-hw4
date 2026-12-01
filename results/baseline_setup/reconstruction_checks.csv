@@ -1,0 +1,22 @@
+check,status
+Dataset fingerprint matches,PASS
+Correct original training size,PASS
+Correct training subset size,PASS
+Correct validation subset size,PASS
+Correct competition test size,PASS
+Training ID order preserved,PASS
+Validation ID order preserved,PASS
+Unique training IDs,PASS
+Unique validation IDs,PASS
+Unique test IDs,PASS
+No train-validation overlap,PASS
+All original IDs preserved,PASS
+No training-test overlap,PASS
+No validation-test overlap,PASS
+All skills present in training,PASS
+All skills present in validation,PASS
+No identical statements across training and validation,PASS
+Validation inputs exclude supervision,PASS
+Validation inputs and targets aligned,PASS
+Test and submission IDs match,PASS
+Unique submission IDs,PASS

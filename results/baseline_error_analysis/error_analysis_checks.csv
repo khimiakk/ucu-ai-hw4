@@ -1,0 +1,14 @@
+check,status
+Both models included,PASS
+All predictions included,PASS
+All incorrect predictions included,PASS
+All incorrect numerical predictions included,PASS
+All formatting and parsing errors included,PASS
+Error categories account for all incorrect predictions,PASS
+All shared failures included,PASS
+Shared failure counts consistent,PASS
+Answer format support complete,PASS
+Typical error match counts valid,PASS
+Aggregate CSV artifacts saved,PASS
+Private diagnostic artifacts saved,PASS
+All error analysis visualizations saved,PASS

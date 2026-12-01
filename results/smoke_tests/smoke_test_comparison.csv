@@ -1,0 +1,3 @@
+model_key,model_id,finite_logits,samples,non_empty_outputs,parsed_answers,token_limit_hits,mean_generated_tokens,mean_latency_seconds,total_generation_seconds,mean_tokens_per_second,peak_gpu_memory_gib
+gemma,google/gemma-3-4b-it,True,4,4,4,0,9.25,1.0518999999999998,4.207599999999999,8.8125,"{'0': 10.884, '1': 5.328}"
+mamaylm,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,True,4,4,4,0,8.75,0.9961250000000001,3.9845000000000006,8.754999999999999,"{'0': 10.884, '1': 5.328}"

@@ -1,0 +1,13 @@
+check,status
+Both baseline experiments completed,PASS
+Two models compared,PASS
+All mathematical skills compared,PASS
+All validation predictions paired,PASS
+Paired prediction IDs are unique,PASS
+Skill winner counts are complete,PASS
+Agreement counts are complete,PASS
+Correct prediction differences are consistent,PASS
+Oracle accuracy within valid range,PASS
+Statistical p-value within valid range,PASS
+All comparison artifacts saved,PASS
+Private paired predictions saved,PASS

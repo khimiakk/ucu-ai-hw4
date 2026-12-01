@@ -1,0 +1,12 @@
+check,status
+Correct number of rows,PASS
+Correct column names,PASS
+Unique identifiers,PASS
+All competition identifiers present,PASS
+Sample submission order preserved,PASS
+No missing answers,PASS
+No empty answers,PASS
+All answers canonical,PASS
+Exported content preserved,PASS
+Fallback count consistent,PASS
+Submission file exists,PASS

@@ -1,0 +1,7 @@
+model,skill,error_category,count
+Gemma,D-MUL10,format_mismatch,4
+Gemma,F-MIXED,normalization_failure,2
+MamayLM,D-MUL10,format_mismatch,4
+MamayLM,F-MIXED,normalization_failure,3
+MamayLM,N-DIVREM,normalization_failure,1
+MamayLM,U-TIME,normalization_failure,1

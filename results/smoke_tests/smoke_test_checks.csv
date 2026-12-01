@@ -1,0 +1,9 @@
+check,status
+Gemma finite logits,PASS
+MamayLM finite logits,PASS
+Gemma generated all responses,PASS
+MamayLM generated all responses,PASS
+Gemma parser operational,PASS
+MamayLM parser operational,PASS
+Gemma no token limit hits,PASS
+MamayLM no token limit hits,PASS

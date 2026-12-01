@@ -1,0 +1,10 @@
+{
+  "total_samples": 306,
+  "gemma_accuracy": 0.6437908496732027,
+  "mamaylm_accuracy": 0.6666666666666666,
+  "best_single_accuracy": 0.6666666666666666,
+  "oracle_correct": 229,
+  "oracle_accuracy": 0.7483660130718954,
+  "oracle_gain_pp": 8.16993464052288,
+  "both_incorrect": 77
+}

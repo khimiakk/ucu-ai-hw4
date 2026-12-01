@@ -1,0 +1,5 @@
+outcome,count,percentage
+Both correct,172,56.209150326797385
+Only Gemma correct,25,8.169934640522875
+Only MamayLM correct,32,10.457516339869281
+Both incorrect,77,25.163398692810457

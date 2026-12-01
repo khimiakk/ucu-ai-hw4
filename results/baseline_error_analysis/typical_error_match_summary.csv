@@ -1,0 +1,3 @@
+model,numeric_errors,matched_errors,unmatched_errors,match_rate
+Gemma,103,5,98,0.04854368932038835
+MamayLM,93,2,91,0.021505376344086023

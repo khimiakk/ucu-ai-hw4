@@ -1,0 +1,5 @@
+error_type,Gemma,MamayLM,total
+cut_off,2,0,2
+divide_instead,0,2,2
+wrong_zeros,2,0,2
+not_greatest,1,0,1

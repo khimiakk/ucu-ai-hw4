@@ -1,0 +1,3 @@
+model,model_type,architecture,hidden_size,num_hidden_layers,vocab_size,max_position_embeddings,checkpoint_dtype,revision
+gemma,gemma3,Gemma3ForConditionalGeneration,2560,34,262208,131072,None,093f9f388b31de276ce2de164bdc2081324b9767
+mamaylm,gemma3,Gemma3ForConditionalGeneration,2560,34,262208,131072,torch.bfloat16,d412311be458242624cf1206c0679fa2fd0defdb

@@ -1,0 +1,10 @@
+{
+  "test": "Exact two-sided McNemar test",
+  "only_gemma_correct": 25,
+  "only_mamaylm_correct": 32,
+  "discordant_pairs": 57,
+  "accuracy_difference_pp": 2.287581699346397,
+  "p_value": 0.42704285650325524,
+  "alpha": 0.05,
+  "statistically_significant": false
+}

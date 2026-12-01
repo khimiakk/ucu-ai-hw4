@@ -1,0 +1,20 @@
+{
+  "source_dataset": "train.csv",
+  "source_sha256": "25b1abba55d2fc3585e0910c12a600b8ef2871914c417a7d3ff16a66f7b9a961",
+  "split_name": "stratified_80_20_seed42",
+  "split_seed": 42,
+  "stratify_column": "skill",
+  "original_train_samples": 1526,
+  "training_samples": 1220,
+  "validation_samples": 306,
+  "test_samples": 3561,
+  "number_of_skills": 29,
+  "input_columns": [
+    "id",
+    "skill",
+    "skill_title",
+    "statement"
+  ],
+  "reconstruction_checks_passed": 21,
+  "reconstruction_checks_total": 21
+}

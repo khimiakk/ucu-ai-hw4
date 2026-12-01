@@ -1,0 +1,15 @@
+{
+  "experiment_id": "S01_mamaylm_zero_shot",
+  "source_experiment": "E02_mamaylm_zero_shot",
+  "validation_accuracy": 0.6666666666666666,
+  "test_samples": 3561,
+  "parsed_answers": 3524,
+  "parse_success_rate": 0.9896096602078068,
+  "fallback_answers": 37,
+  "fallback_rate": 0.010390339792193204,
+  "submission_filename": "submission_E02_mamaylm_zero_shot.csv",
+  "submission_sha256": "120e90e6e24d9f66484aa1869016066356161c713f7db9ccee3c76149644df3b",
+  "public_leaderboard_score": 0.69662,
+  "public_leaderboard_rank_at_submission": 17,
+  "submission_date": "2026-12-01"
+}

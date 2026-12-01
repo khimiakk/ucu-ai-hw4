@@ -1,0 +1,103 @@
+{
+  "seed": 42,
+  "git_commit": "032734e9644c5fe81729cd59fabd291e0fd8f1f6",
+  "strategy": "zero_shot",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 128
+  },
+  "experiments": [
+    {
+      "experiment_id": "E01_gemma_zero_shot",
+      "model_key": "gemma",
+      "model_id": "google/gemma-3-4b-it",
+      "strategy": "zero_shot"
+    },
+    {
+      "experiment_id": "E02_mamaylm_zero_shot",
+      "model_key": "mamaylm",
+      "model_id": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+      "strategy": "zero_shot"
+    }
+  ],
+  "package_versions": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "transformers": "5.20.2",
+    "huggingface-hub": "1.33.0",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "Not installed",
+    "peft": "0.21.2",
+    "trl": "Not installed",
+    "unsloth": "Not installed",
+    "vllm": "Not installed"
+  },
+  "gpu_information": [
+    {
+      "device": 0,
+      "name": "Tesla T4",
+      "vram_gib": 14.56,
+      "compute_capability": "7.5",
+      "native_bf16_supported": false
+    },
+    {
+      "device": 1,
+      "name": "Tesla T4",
+      "vram_gib": 14.56,
+      "compute_capability": "7.5",
+      "native_bf16_supported": false
+    }
+  ],
+  "data": {
+    "source_dataset": "train.csv",
+    "source_sha256": "25b1abba55d2fc3585e0910c12a600b8ef2871914c417a7d3ff16a66f7b9a961",
+    "split_name": "stratified_80_20_seed42",
+    "split_seed": 42,
+    "stratify_column": "skill",
+    "original_train_samples": 1526,
+    "training_samples": 1220,
+    "validation_samples": 306,
+    "test_samples": 3561,
+    "number_of_skills": 29,
+    "input_columns": [
+      "id",
+      "skill",
+      "skill_title",
+      "statement"
+    ],
+    "reconstruction_checks_passed": 21,
+    "reconstruction_checks_total": 21
+  },
+  "model_loading": {
+    "dtype": "torch.float32",
+    "attention_implementation": "eager",
+    "device_map": "balanced",
+    "max_memory": {
+      "0": 12884901888,
+      "1": 12884901888
+    },
+    "quantization": null,
+    "model_revisions": {
+      "gemma": "093f9f388b31de276ce2de164bdc2081324b9767",
+      "mamaylm": "d412311be458242624cf1206c0679fa2fd0defdb"
+    }
+  },
+  "prompt": {
+    "strategy": "zero_shot",
+    "template": "Розв'яжи математичну задачу.\n\n{statement}\n\nНадай лише кінцеву числову відповідь без пояснень.\n\nЗапиши ціле число без роздільників розрядів,\nдесятковий дріб через крапку без зайвих нулів,\nа звичайний дріб — у нескоротному вигляді a/b.\nОбери формат відповідно до умови задачі.\nНе додавай одиниці вимірювання.\n\nФормат відповіді:\nВідповідь: <число>",
+    "used_fields": [
+      "statement"
+    ]
+  },
+  "smoke_test": {
+    "source": "training_subset",
+    "sample_count": 4,
+    "sample_ids": [
+      "d1e290",
+      "b60086",
+      "5d0b5f",
+      "983225"
+    ]
+  }
+}
