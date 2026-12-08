@@ -1,0 +1,5 @@
+experiment_id,model_key,strategy,model_id,model_revision,do_sample,max_new_tokens,validation_samples
+E03_gemma_cot,gemma,cot,google/gemma-3-4b-it,093f9f388b31de276ce2de164bdc2081324b9767,False,512,306
+E04_mamaylm_cot,mamaylm,cot,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,d412311be458242624cf1206c0679fa2fd0defdb,False,512,306
+E05_gemma_few_shot,gemma,few_shot,google/gemma-3-4b-it,093f9f388b31de276ce2de164bdc2081324b9767,False,128,306
+E06_mamaylm_few_shot,mamaylm,few_shot,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,d412311be458242624cf1206c0679fa2fd0defdb,False,128,306

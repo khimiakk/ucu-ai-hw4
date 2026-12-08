@@ -1,0 +1,9 @@
+check,status
+All four responses generated,PASS
+Sample identifiers preserved,PASS
+All responses are non-empty,PASS
+At least one answer successfully parsed,PASS
+Generation token budget respected,PASS
+Checkpoint configuration recorded,PASS
+Pinned model revision preserved,PASS
+GPU memory released,PASS

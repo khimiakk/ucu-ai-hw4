@@ -1,0 +1,4 @@
+experiment,samples,original_correct,revised_correct,original_accuracy,revised_accuracy,original_parsed,revised_parsed,accuracy_change_pp
+E01_gemma_zero_shot,306,197,197,0.6437908496732027,0.6437908496732027,304,304,0.0
+E02_mamaylm_zero_shot,306,204,204,0.6666666666666666,0.6666666666666666,301,301,0.0
+E03_gemma_cot,306,121,263,0.3954248366013072,0.8594771241830066,132,282,46.40522875816994

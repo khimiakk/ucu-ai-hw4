@@ -1,0 +1,15 @@
+check,status
+Correct training subset size,PASS
+Correct validation subset size,PASS
+Unique training identifiers,PASS
+Unique validation identifiers,PASS
+Training identifier order preserved,PASS
+Validation identifier order preserved,PASS
+No identifier overlap,PASS
+All original identifiers preserved,PASS
+No identical statements across subsets,PASS
+All training skills represented,PASS
+All validation skills represented,PASS
+Validation inputs exclude supervision,PASS
+Inputs and targets aligned,PASS
+Dataset fingerprint verified,PASS

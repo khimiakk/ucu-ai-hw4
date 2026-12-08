@@ -40,6 +40,22 @@ COT_PROMPT = (
 )
 
 
+CONCISE_COT_PROMPT = (
+    "Розв'яжи математичну задачу.\n\n"
+    "{statement}\n\n"
+    "Визнач, що саме потрібно знайти.\n"
+    "Коротко запиши лише необхідні обчислення "
+    "та проміжні результати.\n"
+    "Перевір результат і відповідність запитанню.\n"
+    "Не округлюй, якщо цього не вимагає умова.\n\n"
+    "{format_instructions}\n\n"
+    "Не використовуй заголовки, нумерацію, "
+    "Markdown або розгорнуті пояснення.\n"
+    "Останній рядок повинен містити лише "
+    "слово Відповідь, двокрапку і число.\n\n"
+    "Відповідь: <число>"
+)
+
 FEW_SHOT_PROMPT = (
     "Розв'язуй математичні задачі, "
     "орієнтуючись на наведені приклади.\n\n"
@@ -66,6 +82,10 @@ GENERATION_CONFIGS = {
     "few_shot": {
         "do_sample": False,
         "max_new_tokens": 128
+    },
+    "concise_cot": {
+        "do_sample": False,
+        "max_new_tokens": 256
     }
 }
 
@@ -103,6 +123,15 @@ def build_cot_prompt(statement: str) -> str:
         format_instructions=ANSWER_FORMAT_INSTRUCTIONS
     )
 
+def build_concise_cot_prompt(statement: str) -> str:
+    """Construct a concise reasoning prompt."""
+
+    statement = validate_statement(statement)
+
+    return CONCISE_COT_PROMPT.format(
+        statement=statement,
+        format_instructions=ANSWER_FORMAT_INSTRUCTIONS
+    )
 
 def format_few_shot_examples(
     examples: Sequence[Mapping],
@@ -215,6 +244,14 @@ def build_prompt(
             )
         return build_cot_prompt(statement)
 
+    if strategy == "concise_cot":
+        if examples is not None:
+            raise ValueError(
+                "Concise CoT does not accept examples."
+            )
+
+        return build_concise_cot_prompt(statement)
+    
     if strategy == "few_shot":
         return build_few_shot_prompt(statement, examples)
 

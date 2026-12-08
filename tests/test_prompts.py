@@ -1,6 +1,7 @@
 """Unit tests for shared prompt construction utilities."""
 
 import unittest
+from src.prompts import build_concise_cot_prompt
 
 from src.prompts import (
     ANSWER_FORMAT_INSTRUCTIONS,
@@ -210,6 +211,47 @@ class TestPromptConstruction(unittest.TestCase):
                 "unknown",
                 self.statement
             )
+
+    def test_concise_cot_prompt(self):
+
+        prompt = build_concise_cot_prompt(
+            self.statement
+        )
+
+        self.assertIn(self.statement, prompt)
+        self.assertIn("Коротко", prompt)
+        self.assertIn("Markdown", prompt)
+
+        self.assertTrue(
+            prompt.endswith("Відповідь: <число>")
+        )
+
+
+    def test_concise_cot_dispatch(self):
+
+        self.assertEqual(
+            build_prompt(
+                "concise_cot",
+                self.statement
+            ),
+            build_concise_cot_prompt(
+                self.statement
+            )
+        )
+
+
+    def test_concise_cot_configuration(self):
+
+        config = get_generation_config(
+            "concise_cot"
+        )
+
+        self.assertFalse(config["do_sample"])
+
+        self.assertEqual(
+            config["max_new_tokens"],
+            256
+        )
 
 
 class TestGenerationConfiguration(unittest.TestCase):

@@ -1,0 +1,3 @@
+experiment,total_samples,total_input_tokens,total_generated_tokens,mean_input_tokens,mean_generated_tokens,max_generated_tokens,total_generation_seconds,total_generation_minutes,mean_latency_seconds,median_latency_seconds,p95_latency_seconds,aggregate_tokens_per_second,token_limit_hits,eos_completions
+E01 — Zero-shot,306,43771,2882,143.04248366013073,9.418300653594772,57,346.1857,5.769761666666667,1.1313258169934641,1.0991499999999998,1.3795,8.325011691701881,0,306
+E03 — CoT,306,68251,73518,223.04248366013073,240.2549019607843,512,5713.0028,95.21671333333333,18.669943790849675,17.665,33.389399999999995,12.86853911571687,3,303

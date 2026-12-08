@@ -1,0 +1,16 @@
+{
+  "source_experiment": "E03_gemma_cot",
+  "parser_version": "v2",
+  "parser_sha256": "e12b71e5271e14b5a08176dc5adb04990f27c56bdbe4ed347cc51dde9f728007",
+  "git_commit": "00501957b229cb3461552dd83ec4d6e94f8da933",
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "dataset_sha256": "25b1abba55d2fc3585e0910c12a600b8ef2871914c417a7d3ff16a66f7b9a961",
+  "prompt_sha256": "14495b9ce6614e2de9b775f3cbd010a2bedef0cac502698313e89978a9de250f",
+  "validation_samples": 306,
+  "original_accuracy": 0.3954248366013072,
+  "revised_accuracy": 0.8594771241830066,
+  "recovered_answers": 150,
+  "changed_existing_predictions": 0,
+  "additional_model_generations": 0,
+  "evaluation_revision": "post_hoc_format_repair"
+}

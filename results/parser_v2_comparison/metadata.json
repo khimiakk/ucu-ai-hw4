@@ -1,0 +1,7 @@
+{
+  "parser_version": "v2",
+  "parser_sha256": "e12b71e5271e14b5a08176dc5adb04990f27c56bdbe4ed347cc51dde9f728007",
+  "validation_samples": 306,
+  "additional_model_generations": 0,
+  "evaluation_revision": "post_hoc_format_repair"
+}
