@@ -1,0 +1,39 @@
+{
+  "experiment_id": "E03B_gemma_concise_cot_smoke",
+  "model_key": "gemma",
+  "model_id": "google/gemma-3-4b-it",
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "generation_config": {
+    "do_sample": false,
+    "max_new_tokens": 256
+  },
+  "dtype": "torch.float32",
+  "attention_implementation": "eager",
+  "device_map": "balanced",
+  "max_memory": {
+    "0": "12GiB",
+    "1": "12GiB"
+  },
+  "prompt_sha256": "2e8673dac8892f83e8957afb9fa31fe56e1e172a85b442e63c260c2b561b696f",
+  "expected_samples": 12,
+  "metadata": {
+    "git_commit": "74c417c883f4f2f80b843fb328512f754916e5d2",
+    "seed": 42,
+    "strategy": "concise_cot",
+    "parser_version": "v2",
+    "parser_sha256": "e12b71e5271e14b5a08176dc5adb04990f27c56bdbe4ed347cc51dde9f728007",
+    "dataset_sha256": "25b1abba55d2fc3585e0910c12a600b8ef2871914c417a7d3ff16a66f7b9a961",
+    "split_name": "stratified_80_20_seed42",
+    "package_versions": {
+      "torch": "2.11.0+cu130",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "transformers": "5.20.2",
+      "huggingface-hub": "1.33.0",
+      "accelerate": "1.15.0",
+      "peft": "0.21.2"
+    },
+    "prompt_template": "Розв'яжи математичну задачу.\n\n{statement}\n\nВизнач, що саме потрібно знайти.\nКоротко запиши лише необхідні обчислення та проміжні результати.\nПеревір результат і відповідність запитанню.\nНе округлюй, якщо цього не вимагає умова.\n\nЗапиши ціле число без роздільників розрядів,\nдесятковий дріб через крапку без зайвих нулів,\nа звичайний дріб — у нескоротному вигляді a/b.\nОбери формат відповідно до умови задачі.\nНе додавай одиниці вимірювання.\n\nНе використовуй заголовки, нумерацію, Markdown або розгорнуті пояснення.\nОстанній рядок повинен містити лише слово Відповідь, двокрапку і число.\n\nВідповідь: <число>",
+    "subset": "training_smoke_test"
+  }
+}

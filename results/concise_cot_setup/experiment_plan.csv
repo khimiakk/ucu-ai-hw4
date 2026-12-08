@@ -1,0 +1,3 @@
+experiment_id,model_key,strategy,parser,do_sample,max_new_tokens,validation_samples
+E03B_gemma_concise_cot,gemma,concise_cot,v2,False,256,306
+E04_mamaylm_concise_cot,mamaylm,concise_cot,v2,False,256,306

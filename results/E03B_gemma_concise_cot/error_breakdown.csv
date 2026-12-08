@@ -1,0 +1,7 @@
+error_category,count,percentage
+correct,247,80.71895424836602
+incorrect_numeric_answer,48,15.686274509803921
+format_mismatch,4,1.3071895424836601
+normalization_failure,2,0.6535947712418301
+extraction_failure,5,1.6339869281045754
+empty_output,0,0.0

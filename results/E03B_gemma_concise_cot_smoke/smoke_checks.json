@@ -1,0 +1,10 @@
+{
+  "All responses generated": true,
+  "Identifiers preserved": true,
+  "All responses non-empty": true,
+  "All answers parsed with parser v2": true,
+  "No token limit hits": true,
+  "Generation budget respected": true,
+  "Model revision verified": true,
+  "GPU memory released": true
+}
