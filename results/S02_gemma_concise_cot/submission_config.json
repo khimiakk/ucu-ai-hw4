@@ -1,0 +1,35 @@
+{
+  "submission_id": "S02_gemma_concise_cot",
+  "source_experiment": "E03B_gemma_concise_cot",
+  "git_commit": "74c417c883f4f2f80b843fb328512f754916e5d2",
+  "model_key": "gemma",
+  "model_id": "google/gemma-3-4b-it",
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "strategy": "concise_cot",
+  "generation_config": {
+    "do_sample": false,
+    "max_new_tokens": 256
+  },
+  "dtype": "torch.float32",
+  "attention_implementation": "eager",
+  "device_map": "balanced",
+  "parser_version": "v2",
+  "parser_sha256": "e12b71e5271e14b5a08176dc5adb04990f27c56bdbe4ed347cc51dde9f728007",
+  "prompt_template": "Розв'яжи математичну задачу.\n\n{statement}\n\nВизнач, що саме потрібно знайти.\nКоротко запиши лише необхідні обчислення та проміжні результати.\nПеревір результат і відповідність запитанню.\nНе округлюй, якщо цього не вимагає умова.\n\nЗапиши ціле число без роздільників розрядів,\nдесятковий дріб через крапку без зайвих нулів,\nа звичайний дріб — у нескоротному вигляді a/b.\nОбери формат відповідно до умови задачі.\nНе додавай одиниці вимірювання.\n\nНе використовуй заголовки, нумерацію, Markdown або розгорнуті пояснення.\nОстанній рядок повинен містити лише слово Відповідь, двокрапку і число.\n\nВідповідь: <число>",
+  "test_sha256": "2349185ff9f4d567862a3cb01676e8908087ece0e9f9c53ced06ddfc1af66dcc",
+  "sample_submission_sha256": "26ccca8a526876f00486fad21d0db6f5ef3bc085eb09c28be93e4e30d9bbb359",
+  "test_prompt_sha256": "c2a74580eae3e02478f2e707de1d932f2ba5d1caff4fc33d2201bb3703ad6b20",
+  "validation_accuracy": 0.8071895424836601,
+  "expected_test_samples": 3561,
+  "fallback_answer": "0",
+  "package_versions": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "transformers": "5.20.2",
+    "huggingface-hub": "1.33.0",
+    "accelerate": "1.15.0",
+    "peft": "0.21.2"
+  },
+  "seed": 42
+}

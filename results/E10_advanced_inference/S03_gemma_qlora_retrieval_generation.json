@@ -1,0 +1,9 @@
+{
+  "experiment": "S03_gemma_qlora_retrieval",
+  "samples": 3561,
+  "parsed": 3561,
+  "mean_generated_tokens": 34.27267621454648,
+  "seconds_per_sample": 3.6924125425235608,
+  "token_limit_hits": 0,
+  "batch_size": 4
+}

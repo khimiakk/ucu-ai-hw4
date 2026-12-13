@@ -1,0 +1,17 @@
+{
+  "teacher_model": "Qwen/Qwen3-4B",
+  "teacher_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "samples": 1220,
+  "parsed": 1218,
+  "correct": 1129,
+  "accuracy": 0.9254098360655738,
+  "accepted_traces": 1090,
+  "acceptance_rate": 0.8934426229508197,
+  "rejected_traces": 130,
+  "covered_skills": 29,
+  "mean_generated_tokens": 40.613934426229505,
+  "mean_reasoning_chars": 34.893577981651376,
+  "token_limit_hits": 0,
+  "quality_filter_version": "v2",
+  "reused_pilot_generations": 58
+}

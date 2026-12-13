@@ -1,0 +1,20 @@
+{
+  "total_samples": 306,
+  "correct": 259,
+  "incorrect": 47,
+  "accuracy": 0.8464052287581699,
+  "macro_skill_accuracy": 0.8351345972035629,
+  "numerically_correct": 262,
+  "numeric_accuracy": 0.8562091503267973,
+  "parsed_answers": 296,
+  "parse_success_rate": 0.9673202614379085,
+  "parsing_failures": 10,
+  "format_mismatches": 3,
+  "incorrect_numeric_answers": 34,
+  "number_of_skills": 29,
+  "successful_executions": 296,
+  "failed_executions": 10,
+  "execution_success_rate": 0.9673202614379085,
+  "executed_but_incorrect": 37,
+  "accuracy_among_executed": 0.875
+}

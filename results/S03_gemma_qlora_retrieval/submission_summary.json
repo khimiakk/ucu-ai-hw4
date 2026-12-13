@@ -1,0 +1,14 @@
+{
+  "submission_id": "S03_gemma_qlora_retrieval",
+  "validation_accuracy": 0.9509803921568627,
+  "test_samples": 3561,
+  "parsed_answers": 3561,
+  "parse_success_rate": 1.0,
+  "fallback_answers": 0,
+  "missing_answers": 0,
+  "duplicate_ids": 0,
+  "token_limit_hits": 0,
+  "mean_generated_tokens": 34.27267621454648,
+  "seconds_per_sample": 3.6924125425235608,
+  "submission_sha256": "919ba2f439c16fe06c64cf8cff1f7441d649968bfbb5e05595acef6999016ab9"
+}

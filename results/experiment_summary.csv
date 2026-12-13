@@ -1,0 +1,35 @@
+experiment_id,model_or_pipeline,policy,correct,samples,accuracy,source_relative_to_results
+E09B,Gemma QLoRA Fine-tuned,historical validation,284,306,0.9281045751633987,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E03,Gemma Verbose CoT,historical validation,263,306,0.8594771241830066,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E07,Gemma Program-of-Thought,historical validation,259,306,0.8464052287581699,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E05,Gemma Retrieval CoT,historical validation,255,306,0.8333333333333334,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E03B,Gemma Concise CoT,historical validation,247,306,0.8071895424836601,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E09A,Gemma Quantized Base,historical validation,218,306,0.7124183006535948,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E04,MamayLM Concise CoT,historical validation,209,306,0.6830065359477124,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E02,MamayLM Zero-shot,historical validation,204,306,0.6666666666666666,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E01,Gemma Zero-shot,historical validation,197,306,0.6437908496732027,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E06,MamayLM Retrieval CoT,historical validation,160,306,0.5228758169934641,E09_gemma_qlora_mixed/all_experiments_comparison.csv
+E09C,Gemma QLoRA batched,greedy,284,306,0.9281045751633987,E10_advanced_inference/E09C_metrics.json
+E10A,Gemma QLoRA retrieval,greedy,291,306,0.9509803921568627,E10_advanced_inference/E10A_metrics.json
+E11,Complementary inference,majority,296,306,0.9673202614379085,E11_complementary/validation_comparison.csv
+E11,Complementary inference,tool_sample_agreement,296,306,0.9673202614379085,E11_complementary/validation_comparison.csv
+E11,Complementary inference,format_only,293,306,0.9575163398692811,E11_complementary/validation_comparison.csv
+E11,Complementary inference,retrieval,291,306,0.9509803921568627,E11_complementary/validation_comparison.csv
+E11,Complementary inference,sampled,291,306,0.9509803921568627,E11_complementary/validation_comparison.csv
+E11,Complementary inference,tool_priority,279,306,0.9117647058823529,E11_complementary/validation_comparison.csv
+E12,Adaptive verifier,majority,296,306,0.9673202614379085,E12_verification/verification_comparison.csv
+E12,Adaptive verifier,base_verifier,295,306,0.9640522875816994,E12_verification/verification_comparison.csv
+E12,Adaptive verifier,verifier_agreement,294,306,0.9607843137254902,E12_verification/verification_comparison.csv
+E12,Adaptive verifier,candidate_supported,290,306,0.9477124183006536,E12_verification/verification_comparison.csv
+E12,Adaptive verifier,finetuned_verifier,287,306,0.9379084967320261,E12_verification/verification_comparison.csv
+E14,Computational Gemma,two_tools_agree,301,306,0.9836601307189542,E14_verified_tool_distillation/be3b223ea6451781/validation_comparison.csv
+E14,Computational Gemma,new_tool_raw,300,306,0.9803921568627451,E14_verified_tool_distillation/be3b223ea6451781/validation_comparison.csv
+E14,Computational Gemma,new_tool_priority,300,306,0.9803921568627451,E14_verified_tool_distillation/be3b223ea6451781/validation_comparison.csv
+E14,Computational Gemma,new_tool_tiebreak,297,306,0.9705882352941176,E14_verified_tool_distillation/be3b223ea6451781/validation_comparison.csv
+E14,Computational Gemma,four_way_vote,297,306,0.9705882352941176,E14_verified_tool_distillation/be3b223ea6451781/validation_comparison.csv
+E14,Computational Gemma,majority,296,306,0.9673202614379085,E14_verified_tool_distillation/be3b223ea6451781/validation_comparison.csv
+E15,Verified retrieval consensus,selective_consensus,302,306,0.9869281045751634,E15_verified_retrieval/validation_comparison.csv
+E15,Verified retrieval consensus,full_consensus,302,306,0.9869281045751634,E15_verified_retrieval/validation_comparison.csv
+E15,Verified retrieval consensus,full_formatted_consensus,302,306,0.9869281045751634,E15_verified_retrieval/validation_comparison.csv
+E15,Verified retrieval consensus,worked_priority,301,306,0.9836601307189542,E15_verified_retrieval/validation_comparison.csv
+E15,Verified retrieval consensus,S05_direct,300,306,0.9803921568627451,E15_verified_retrieval/validation_comparison.csv

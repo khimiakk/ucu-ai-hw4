@@ -1,0 +1,12 @@
+{
+  "experiment_id": "E09A_gemma_quantized_base",
+  "samples": 306,
+  "correct": 218,
+  "accuracy": 0.7124183006535948,
+  "numeric_accuracy": 0.7222222222222222,
+  "macro_skill_accuracy": 0.7294297656366622,
+  "parse_success_rate": 0.8823529411764706,
+  "mean_generated_tokens": 60.408496732026144,
+  "seconds_per_sample": 5.766579133323529,
+  "token_limit_hits": 10
+}

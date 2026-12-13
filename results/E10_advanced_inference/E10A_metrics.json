@@ -1,0 +1,10 @@
+{
+  "samples": 306,
+  "correct": 291,
+  "accuracy": 0.9509803921568627,
+  "numeric_accuracy": 0.9575163398692811,
+  "macro_skill_accuracy": 0.9566353187042841,
+  "parse_success_rate": 1.0,
+  "seconds_per_sample": 3.5658319596411765,
+  "mean_generated_tokens": 33.709150326797385
+}

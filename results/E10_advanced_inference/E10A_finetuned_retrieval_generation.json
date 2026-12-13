@@ -1,0 +1,9 @@
+{
+  "experiment": "E10A_finetuned_retrieval",
+  "samples": 306,
+  "parsed": 306,
+  "mean_generated_tokens": 33.709150326797385,
+  "seconds_per_sample": 3.5658319596411765,
+  "token_limit_hits": 0,
+  "batch_size": 4
+}

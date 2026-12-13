@@ -1,0 +1,13 @@
+{
+  "batch_size": 8,
+  "seconds_per_sample": 2.6498988481875045,
+  "serial_seconds_per_sample": 5.672462243625006,
+  "adapter_sha256": "9d51a45e622124dff60a416fa649e1365f749d4789511c7fec5d2caa7cc3ad83",
+  "generation_config": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "use_cache": true,
+    "pad_token_id": 0,
+    "return_dict_in_generate": false
+  }
+}

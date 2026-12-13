@@ -1,0 +1,4 @@
+batch_size,raw_matches,samples,seconds_per_sample,peak_gpu_memory_gib,status
+8,8,8,5.2457310355,7.482038974761963,success
+4,8,8,5.091043827375017,5.996358871459961,success
+1,8,8,7.112388857875061,,success

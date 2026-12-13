@@ -1,0 +1,19 @@
+{
+  "total_samples": 29,
+  "correct": 25,
+  "incorrect": 4,
+  "accuracy": 0.8620689655172413,
+  "macro_skill_accuracy": 0.8620689655172413,
+  "numerically_correct": 25,
+  "numeric_accuracy": 0.8620689655172413,
+  "parsed_answers": 28,
+  "parse_success_rate": 0.9655172413793104,
+  "parsing_failures": 1,
+  "format_mismatches": 0,
+  "incorrect_numeric_answers": 3,
+  "number_of_skills": 29,
+  "successful_executions": 28,
+  "execution_success_rate": 0.9655172413793104,
+  "tool_parser_version": "v3",
+  "additional_model_generations": 0
+}

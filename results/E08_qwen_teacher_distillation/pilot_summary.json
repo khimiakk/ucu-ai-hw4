@@ -1,0 +1,14 @@
+{
+  "samples": 58,
+  "parsed": 58,
+  "correct": 57,
+  "accuracy": 0.9827586206896551,
+  "accepted_traces": 44,
+  "acceptance_rate": 0.7586206896551724,
+  "mean_generated_tokens": 43.98275862068966,
+  "mean_reasoning_chars": 50.20454545454545,
+  "token_limit_hits": 0,
+  "wall_clock_seconds": 74.47050115800002,
+  "seconds_per_sample": 1.283974157896552,
+  "estimated_full_generation_minutes": 26.107474543896558
+}

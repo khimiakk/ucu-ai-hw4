@@ -1,0 +1,9 @@
+{
+  "samples": 306,
+  "correct": 284,
+  "accuracy": 0.9281045751633987,
+  "numeric_accuracy": 0.9411764705882353,
+  "raw_matches": 306,
+  "answer_matches": 306,
+  "seconds_per_sample": 2.657295412713726
+}

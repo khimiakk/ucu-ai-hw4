@@ -1,0 +1,6 @@
+error,count
+ValueError: Unsupported function call.,3
+ValueError: Result is not an integer.,3
+ValueError: Invalid tool response format.,2
+ValueError: Expected an integer.,1
+ValueError: Non-rational square root.,1

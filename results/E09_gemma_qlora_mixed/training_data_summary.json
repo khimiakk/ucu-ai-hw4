@@ -1,0 +1,10 @@
+{
+  "original_samples": 1220,
+  "teacher_reasoning_samples": 1173,
+  "answer_only_samples": 47,
+  "total_training_records": 1220,
+  "validation_overlap": 0,
+  "duplicate_ids": 0,
+  "distillation_sha256": "e5938d62e647eed0c2b220c113e63779a39a4f713f5fdd2dcec71898db4aa6bf",
+  "mixed_dataset_sha256": "1fe25b89e5ce8cb34ba919fda90b698725428411d42d6363f67ebe886404013f"
+}

@@ -1,0 +1,1 @@
+{"adapter_sha256": "82a50d388cf6375c916b516193a5e4140b23a7796eda4c8f548f0dd94946d286", "executed": 3524, "fallback_count": 37, "policy": "new_tool_raw", "submission_sha256": "5c6b32c9170965b643e9ddb632a661629ea4eb5359bbd4a67ce41787cdda4440", "test_samples": 3561, "validation_accuracy": 0.9803921568627451, "validation_correct": 300, "validation_samples": 306}

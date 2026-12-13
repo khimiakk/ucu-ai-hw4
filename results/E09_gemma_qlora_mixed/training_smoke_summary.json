@@ -1,0 +1,11 @@
+{
+  "loss": 0.2812280058860779,
+  "sequence_tokens": 447,
+  "supervised_tokens": 197,
+  "forward_backward_seconds": 5.196125266000081,
+  "parameters_with_gradients": 476,
+  "nonfinite_gradients": 0,
+  "nonzero_gradients": 238,
+  "peak_gpu_memory_gib": 6.4137163162231445,
+  "optimizer_steps": 0
+}

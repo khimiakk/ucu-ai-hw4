@@ -1,0 +1,6 @@
+submission_id,submission_filename,public_score,private_score,evaluated_for_final_score
+S01,submission_E02_mamaylm_zero_shot.csv,0.69662,0.67990,False
+S02,submission_S02_gemma_concise_cot.csv,0.84269,0.84917,False
+S03,S03_gemma_qlora_retrieval.csv,0.94756,0.95026,False
+S05,S05_direct_tool_be3b223ea6451781.csv,0.97940,0.98315,True
+S06,S06_E15_selective_consensus.csv,0.98127,0.98435,True

@@ -1,0 +1,9 @@
+{
+  "samples": 16,
+  "matching_raw_outputs": 16,
+  "matching_final_answers": 16,
+  "seconds_per_sample": 5.142851777312487,
+  "gpu": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "adapter_sha256": "9d51a45e622124dff60a416fa649e1365f749d4789511c7fec5d2caa7cc3ad83"
+}

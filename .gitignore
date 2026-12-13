@@ -42,3 +42,8 @@ outputs/
 wandb/
 runs/
 logs/
+
+# Private experimental artifacts
+private/
+*.zip
+*.jsonl

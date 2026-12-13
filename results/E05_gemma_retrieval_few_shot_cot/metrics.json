@@ -1,0 +1,15 @@
+{
+  "total_samples": 306,
+  "correct": 255,
+  "incorrect": 51,
+  "accuracy": 0.8333333333333334,
+  "macro_skill_accuracy": 0.8338122605363985,
+  "numerically_correct": 259,
+  "numeric_accuracy": 0.8464052287581699,
+  "parsed_answers": 298,
+  "parse_success_rate": 0.9738562091503268,
+  "parsing_failures": 8,
+  "format_mismatches": 4,
+  "incorrect_numeric_answers": 39,
+  "number_of_skills": 29
+}

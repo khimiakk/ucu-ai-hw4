@@ -1,0 +1,4 @@
+error_category,count
+correct,284
+incorrect_numeric_answer,18
+format_mismatch,4

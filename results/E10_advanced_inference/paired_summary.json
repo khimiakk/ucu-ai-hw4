@@ -1,0 +1,12 @@
+{
+  "primary_accuracy": 0.9281045751633987,
+  "retrieval_accuracy": 0.9509803921568627,
+  "both_correct": 280,
+  "primary_only_correct": 4,
+  "retrieval_only_correct": 11,
+  "both_incorrect": 11,
+  "agreement": 291,
+  "disagreement": 15,
+  "oracle_correct": 295,
+  "oracle_accuracy": 0.9640522875816994
+}

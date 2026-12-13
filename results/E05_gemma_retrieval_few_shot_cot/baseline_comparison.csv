@@ -1,0 +1,3 @@
+strategy,correct,accuracy,change_pp
+Concise CoT,247,0.8071895424836601,0.0
+Retrieval Few-shot CoT,255,0.8333333333333334,2.614379084967322

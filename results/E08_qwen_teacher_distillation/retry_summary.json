@@ -1,0 +1,10 @@
+{
+  "retry_samples": 130,
+  "correct": 117,
+  "accuracy": 0.9,
+  "recovered_traces": 83,
+  "recovery_rate": 0.6384615384615384,
+  "remaining_rejections": 47,
+  "mean_generated_tokens": 467.46153846153845,
+  "token_limit_hits": 2
+}

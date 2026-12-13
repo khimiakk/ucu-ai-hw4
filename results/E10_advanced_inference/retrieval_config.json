@@ -1,0 +1,7 @@
+{
+  "retrieval_k": 3,
+  "retrieval_method": "normalized_sequence_similarity",
+  "batch_size": 4,
+  "demonstration_sha256": "e5938d62e647eed0c2b220c113e63779a39a4f713f5fdd2dcec71898db4aa6bf",
+  "adapter_sha256": "9d51a45e622124dff60a416fa649e1365f749d4789511c7fec5d2caa7cc3ad83"
+}

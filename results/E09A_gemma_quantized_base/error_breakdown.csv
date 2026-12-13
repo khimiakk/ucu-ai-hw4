@@ -1,0 +1,6 @@
+error_category,count
+correct,218
+incorrect_numeric_answer,49
+normalization_failure,22
+extraction_failure,14
+format_mismatch,3

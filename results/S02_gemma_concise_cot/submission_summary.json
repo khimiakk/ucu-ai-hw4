@@ -1,0 +1,16 @@
+{
+  "experiment_id": "S02_gemma_concise_cot",
+  "source_experiment": "E03B_gemma_concise_cot",
+  "validation_accuracy": 0.8071895424836601,
+  "test_samples": 3561,
+  "parsed_answers": 3468,
+  "fallback_answers": 93,
+  "parse_success_rate": 0.9738837405223252,
+  "total_generation_seconds": 16374.4588,
+  "total_generation_hours": 4.548460777777778,
+  "mean_latency_seconds": 4.598275428250491,
+  "token_limit_hits": 58,
+  "submission_filename": "submission_S02_gemma_concise_cot.csv",
+  "public_leaderboard_score": 0.84269,
+  "private_leaderboard_score": 0.84917
+}

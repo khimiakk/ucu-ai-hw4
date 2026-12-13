@@ -1,0 +1,18 @@
+{
+  "original_training_samples": 1220,
+  "first_pass_traces": 1090,
+  "recovered_retry_traces": 83,
+  "final_training_traces": 1173,
+  "final_coverage_rate": 0.9614754098360656,
+  "remaining_rejections": 47,
+  "covered_skills": 29,
+  "duplicate_ids": 0,
+  "validation_overlap": 0,
+  "incorrect_final_answers": 0,
+  "sft_dataset_filename": "gemma_sft_training.jsonl",
+  "sft_dataset_sha256": "e5938d62e647eed0c2b220c113e63779a39a4f713f5fdd2dcec71898db4aa6bf",
+  "student_prompt_strategy": "concise_cot",
+  "training_format": "chat_messages",
+  "student_model": "google/gemma-3-4b-it",
+  "student_revision": "093f9f388b31de276ce2de164bdc2081324b9767"
+}

@@ -1,0 +1,10 @@
+{
+  "Correct number of rows": true,
+  "Correct submission columns": true,
+  "Unique identifiers": true,
+  "Official submission order preserved": true,
+  "No missing answers": true,
+  "No empty answers": true,
+  "Canonical answer formatting": true,
+  "Parsing totals match inference summary": true
+}

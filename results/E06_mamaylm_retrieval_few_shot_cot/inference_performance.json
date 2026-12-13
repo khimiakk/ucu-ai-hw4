@@ -1,0 +1,16 @@
+{
+  "total_samples": 306,
+  "total_input_tokens": 122114,
+  "total_generated_tokens": 5625,
+  "mean_input_tokens": 399.06535947712416,
+  "mean_generated_tokens": 18.38235294117647,
+  "max_generated_tokens": 223,
+  "total_generation_seconds": 691.2547,
+  "total_generation_minutes": 11.520911666666667,
+  "mean_latency_seconds": 2.259002287581699,
+  "median_latency_seconds": 1.55415,
+  "p95_latency_seconds": 5.26785,
+  "aggregate_tokens_per_second": 8.137376859788441,
+  "token_limit_hits": 0,
+  "eos_completions": 306
+}

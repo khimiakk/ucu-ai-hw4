@@ -1,0 +1,6 @@
+policy,correct,accuracy,recovered,regressed,worked_queries,alternate_queries
+selective_consensus,302,0.9869281045751634,2,0,22,22
+full_consensus,302,0.9869281045751634,2,0,306,23
+full_formatted_consensus,302,0.9869281045751634,2,0,306,23
+worked_priority,301,0.9836601307189542,2,1,306,0
+S05_direct,300,0.9803921568627451,0,0,0,0

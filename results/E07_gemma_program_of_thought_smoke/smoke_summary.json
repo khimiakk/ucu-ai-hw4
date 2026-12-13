@@ -1,0 +1,22 @@
+{
+  "samples": 29,
+  "correct": 19,
+  "accuracy": 0.6551724137931034,
+  "successful_executions": 20,
+  "execution_success_rate": 0.6896551724137931,
+  "failed_executions": 9,
+  "total_samples": 29,
+  "total_input_tokens": 9791,
+  "total_generated_tokens": 780,
+  "mean_input_tokens": 337.62068965517244,
+  "mean_generated_tokens": 26.896551724137932,
+  "max_generated_tokens": 106,
+  "total_generation_seconds": 88.59160000000001,
+  "total_generation_minutes": 1.476526666666667,
+  "mean_latency_seconds": 3.05488275862069,
+  "median_latency_seconds": 2.1799,
+  "p95_latency_seconds": 6.451459999999996,
+  "aggregate_tokens_per_second": 8.804446471223004,
+  "token_limit_hits": 0,
+  "eos_completions": 29
+}

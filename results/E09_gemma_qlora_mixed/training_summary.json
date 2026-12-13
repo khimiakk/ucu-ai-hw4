@@ -1,0 +1,20 @@
+{
+  "experiment_id": "E09_gemma_qlora_mixed",
+  "base_model": "google/gemma-3-4b-it",
+  "base_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "completed_epochs": 3,
+  "completed_optimizer_steps": 231,
+  "training_samples": 1220,
+  "trainable_parameters": 59604992,
+  "initial_epoch_loss": 0.18858541283381228,
+  "final_epoch_loss": 0.03153945520138631,
+  "total_training_minutes": 191.34157664403352,
+  "peak_gpu_memory_gib": 7.112997055053711,
+  "training_dataset_sha256": "1fe25b89e5ce8cb34ba919fda90b698725428411d42d6363f67ebe886404013f",
+  "validation_accuracy": 0.9281045751633987,
+  "quantized_base_accuracy": 0.7124183006535948,
+  "finetuning_improvement_pp": 21.568627450980394,
+  "previous_best_accuracy": 0.8594771241830066,
+  "validation_samples": 306,
+  "validation_batch_size": 1
+}
